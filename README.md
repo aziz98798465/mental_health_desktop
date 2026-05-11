@@ -58,8 +58,8 @@ MindCare centralise les besoins d'un cabinet universitaire de psychologie:
 1. Cloner le depot
 
 ```bash
-git clone https://github.com/tounekty/PIDEV_3A43.git
-cd PIDEV_3A43
+https://github.com/aziz98798465/mental_health_desktop
+
 ```
 
 2. Installer les dependances
