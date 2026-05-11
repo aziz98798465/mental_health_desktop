@@ -112,34 +112,4 @@ src/
 
 ---
 
-## Equipe et contributions
 
-- Tounekty Haythem
-- roles: Chef de projet
-- liens GitHub: https://github.com/tounekty
-- --------------------------
-- Ben Brahim Mohamed Aziz
-- roles: Dev backend / base de donnees
-- liens GitHub: https://github.com/aziz98798465
-- --------------------------
-- Ahmed Omri
-- roles: Dev frontend JavaFX / UI
-- liens GitHub: https://github.com/ahmedomridev
-- --------------------------
-- Abdellaoui Nader
-- roles: Dev services / integration API
-- liens GitHub: https://github.com/nader0abdellaoui
-- --------------------------
-- Nawress Hichri
-- roles:QA / tests et validation
-- liens GitHub: https://github.com/nawress01
-- --------------------------
-- Laarousi Sarah
-- roles: Documentation / support
-- liens GitHub: https://github.com/sarahlaroussi
-
----
-
-## 📜 Licence
-
-Projet académique ESPRIT — PIDEV 2026
